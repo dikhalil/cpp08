@@ -6,7 +6,7 @@
 /*   By: dikhalil <dikhalil@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/19 17:32:59 by dikhalil          #+#    #+#             */
-/*   Updated: 2025/11/19 18:54:16 by dikhalil         ###   ########.fr       */
+/*   Updated: 2025/12/03 18:35:53 by dikhalil         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 #include <stack>
 
 template <typename T>
-class MutantStack :public std::stack<T>
+class MutantStack : public std::stack<T>
 {
     public:
         MutantStack();

@@ -6,14 +6,14 @@
 /*   By: dikhalil <dikhalil@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/19 17:32:49 by dikhalil          #+#    #+#             */
-/*   Updated: 2025/11/19 18:57:41 by dikhalil         ###   ########.fr       */
+/*   Updated: 2025/12/03 18:37:03 by dikhalil         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "MutantStack.hpp"
 
 template <typename T>
-MutantStack<T>::MutantStack() : std::stack<T>(){}
+MutantStack<T>::MutantStack() : std::stack<T>() {}
 
 template <typename T>
 MutantStack<T>::MutantStack(const MutantStack<T>& other) : std::stack<T>(other) {}
